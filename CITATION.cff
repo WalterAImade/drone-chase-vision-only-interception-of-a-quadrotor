@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite it as below."
+type: software
+title: "Drone Chase - Vision-Only Interception of a Quadrotor"
+abstract: "Aerial Robotics course project at Politecnico di Milano: a follower quadrotor searches for, catches up with and tracks a leader flying an unknown trajectory, using only a simulated on-board camera, in Gazebo with telekyb3 / GenoM3."
+authors:
+  - family-names: "Castelli"
+    given-names: "Enrico"
+  - family-names: "Livi"
+    given-names: "Giuliano"
+date-released: 2026-12-01
+repository-code: "https://github.com/WalterAImade/drone-chase-vision-only-interception-of-a-quadrotor"
+license: MIT
